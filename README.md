@@ -42,10 +42,10 @@
 
 ## 🚀 Featured Projects
 
-- **NoteSpace** — Full-stack note-taking and productivity platform built with Next.js, React, Node.js, Express.js, PostgreSQL, MongoDB, MySQL, Google OAuth, and Gemini AI integration for automated note rewriting and categorized organization. *([Live Demo](#) | [GitHub](#))*
-- **CineTrack** — Full-stack movie and TV show tracking application built with Next.js, Prisma ORM, Neon PostgreSQL, Cloudinary, and Nodemailer OTP authentication. *([Live Demo](#) | [GitHub](#))*
-- **Pic-Note** — Full-stack social media web application built with Next.js, React, Node.js, PostgreSQL, Prisma ORM, BetterAuth/JWT, and Cloudinary. *([Live Demo](https://picnote-theta.vercel.app) | [GitHub](#))*
-- **Task-Flow** — Full-stack task management system built with React.js, Node.js, Express.js, and MongoDB. *([Live Demo](#) | [GitHub](#))*
+- **CineTrack** — Full-stack movie and TV show tracking application built with Next.js, Prisma ORM, Neon PostgreSQL, Cloudinary, and Nodemailer OTP authentication. *([Live Demo](https://cinetrack-pro.vercel.app/))*
+- **NoteSpace** — Full-stack note-taking and productivity platform built with Next.js, React, Node.js, Express.js, PostgreSQL, MongoDB, MySQL, Google OAuth, and Gemini AI integration for automated note rewriting and categorized organization.
+- **Pic-Note** — Full-stack social media web application built with Next.js, React, Node.js, PostgreSQL, Prisma ORM, BetterAuth/JWT, and Cloudinary.
+- **Task-Flow** — Full-stack task management system built with React.js, Node.js, Express.js, and MongoDB.
 
 ### 🚧 Currently Building
 - **ShopKart** — Multi-category full-stack e-commerce web application *(Next.js, JavaScript, Prisma ORM, Neon PostgreSQL)*
